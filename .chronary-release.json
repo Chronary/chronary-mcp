@@ -1,9 +1,9 @@
 {
   "artifact": "mcp",
-  "version": "1.8.6",
-  "public_tag": "v1.8.6",
-  "private_source_sha": "74dd62c54faeb1023e089814a1f9422eb4f88c99",
-  "private_release_tag": "public-release/20261126.1-74dd62c",
+  "version": "1.8.7",
+  "public_tag": "v1.8.7",
+  "private_source_sha": "8c9ea96a6725b0a32b871aacce953e283d6a6d5a",
+  "private_release_tag": "public-release/20261219.1-8c9ea96",
   "publish_registry": true,
-  "generated_at": "2026-11-26T16:33:56.841Z"
+  "generated_at": "2026-12-19T08:32:08.601Z"
 }

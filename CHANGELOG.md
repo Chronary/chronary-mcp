@@ -2,7 +2,11 @@
 
 All notable changes to `@chronary/mcp` will be documented in this file starting with the soft-launch release.
 
-## 1.8.6 — unreleased
+## 1.8.7 — unreleased
+
+- Rebuilt against `@chronary/toolkit` 1.8.4: `openWorldHint` is `true` on every tool that fires a webhook, fetches an outside iCal feed, publishes a public page or removes published copies from a connected human's calendar, matching the hosted server (#3062). Hints only: no tool behaves differently. Still 65 tools.
+
+## 1.8.6 — 2026-11-26
 
 - `list_agents` takes `include_decommissioned` (decommissioned agents are left out unless it is `true` or `status` is set), and the `list_agents` and `list_calendars` descriptions say how each list is filtered, ordered and paged, matching the hosted server (#2749). Rebuilt against `@chronary/toolkit` 1.8.1, which carries the change.
 
