@@ -1,5 +1,7 @@
 # @chronary/mcp
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-chronary-chronary-mcp-28e0b131/badge.svg)](https://www.tensorblock.co/mcp/servers/github-chronary-chronary-mcp-28e0b131)
+
 MCP server for [Chronary](https://chronary.ai) — calendar tools for AI assistants.
 
 Drops 65 calendar tools (manage agents, calendars, and events, request human Google/Microsoft setup, find meeting times, run scheduling proposals, configure availability rules, manage webhooks, iCal subscriptions, scoped keys, audit log, usage, and billing status with ask-your-human upgrade requests) into any MCP-compatible client: Claude Desktop, Cursor, VS Code Copilot, Claude Code, Windsurf.
